@@ -9,8 +9,12 @@ Lista pronta para copiar: `tools/zona-dns.txt`.
 
 1. Acesse https://registro.br e faça login.
 2. Vá em **Meus domínios** (ou Painel) e selecione **fariasjr.com.br**.
-3. Clique em **Editar zona DNS** (o **modo simples** é o mais fácil).
-4. Crie/ajuste os registros abaixo:
+3. Na seção **DNS**, clique em **Configurar endereçamento**.
+4. Role a página e clique em **Modo Avançado** → **Confirmar**.
+5. Se aparecer a mensagem de que os servidores DNS estão em transição, aguarde
+   algumas horas (domínio recém-registrado). Quando liberar, clique em
+   **Configurar zona DNS**.
+6. Clique em **Nova entrada** e adicione os registros abaixo (um por um):
 
 | Tipo  | Nome | Valor |
 |-------|------|-------|
@@ -27,7 +31,7 @@ Lista pronta para copiar: `tools/zona-dns.txt`.
 > Se o painel já tiver registros antigos para `@` ou `www`, remova-os antes.
 > O `CNAME` de `www` deve apontar para `fariasjr.github.io` **sem** barra no final.
 
-5. Salve. A propagação costuma levar de alguns minutos a algumas horas.
+7. Salve. A propagação costuma levar de alguns minutos a algumas horas.
 
 ## 2. Finalize no GitHub Pages
 

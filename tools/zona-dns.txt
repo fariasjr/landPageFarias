@@ -1,9 +1,14 @@
 # Zona DNS para fariasjr.com.br (GitHub Pages)
 
-## Modo simples (recomendado)
+## Como chegar na zona DNS
 
-No painel do Registro.br, em **fariasjr.com.br > Editar zona DNS > Modo simples**,
-adicione um registro por linha:
+No painel do Registro.br: **fariasjr.com.br > DNS > Configurar endereçamento >
+Modo Avançado > Confirmar > Configurar zona DNS > Nova entrada**.
+
+Em domínios recém-registrados, a opção "Configurar zona DNS" pode levar algumas
+horas para aparecer enquanto os servidores DNS entram em transição.
+
+## Registros (modo avançado / Nova entrada)
 
 | Tipo | Nome | Valor / Destino | TTL |
 |------|------|-----------------|-----|
