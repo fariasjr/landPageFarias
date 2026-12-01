@@ -1,0 +1,24 @@
+# Severino Farias
+
+Severino Farias da Silva Junior é Analista e Desenvolvedor de BI, criador de landing pages e profissional de tecnologia e administração.
+
+## Serviços
+
+- Criação de landing pages responsivas e focadas em conversão, com registro e configuração de domínio próprio
+- Dashboards executivos em Microsoft Power BI
+- Chatbots para WhatsApp e Instagram com agendamento integrado à agenda
+- Power Query, DAX, ETL e modelagem de dados
+- MySQL, PostgreSQL e SQL Server
+- Análise administrativa, relatórios, controles e indicadores
+- Montagem e manutenção de computadores
+- Instalação de sistemas e configuração de redes
+
+## Experiência e formação
+
+Mais de cinco anos de experiência em BI e dados. Experiência no CERS, Açomais, GR Software, Proopen e Antonio Soluções. Bacharel em Sistemas de Informação pela UNINASSAU e em Administração de Empresas pela Faculdade Santa Helena.
+
+## Contato
+
+- LinkedIn: https://linkedin.com/in/sairafjr
+- E-mail: sairafjr@hotmail.com
+- Telefone e WhatsApp: +55 81 98740-4523
