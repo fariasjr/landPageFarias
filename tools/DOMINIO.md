@@ -1,12 +1,15 @@
 # Como apontar o domínio fariasjr.com.br para o GitHub Pages
 
-O domínio já está registrado no Registro.br. Falta configurar a zona DNS.
+O domínio já está registrado e ativo no Registro.br. Falta configurar a zona DNS
+(hoje ela só tem SOA/NS e um TXT de SPF).
+
+Lista pronta para copiar: `tools/zona-dns.txt`.
 
 ## 1. Configure o DNS no Registro.br
 
 1. Acesse https://registro.br e faça login.
 2. Vá em **Meus domínios** (ou Painel) e selecione **fariasjr.com.br**.
-3. Clique em **Editar zona DNS** (modo avançado).
+3. Clique em **Editar zona DNS** (o **modo simples** é o mais fácil).
 4. Crie/ajuste os registros abaixo:
 
 | Tipo  | Nome | Valor |

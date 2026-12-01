@@ -1,0 +1,52 @@
+# Zona DNS para fariasjr.com.br (GitHub Pages)
+
+## Modo simples (recomendado)
+
+No painel do Registro.br, em **fariasjr.com.br > Editar zona DNS > Modo simples**,
+adicione um registro por linha:
+
+| Tipo | Nome | Valor / Destino | TTL |
+|------|------|-----------------|-----|
+| A | @ (ou em branco) | 185.199.108.153 | 3600 |
+| A | @ (ou em branco) | 185.199.109.153 | 3600 |
+| A | @ (ou em branco) | 185.199.110.153 | 3600 |
+| A | @ (ou em branco) | 185.199.111.153 | 3600 |
+| AAAA | @ (ou em branco) | 2606:50c0:8000::153 | 3600 |
+| AAAA | @ (ou em branco) | 2606:50c0:8001::153 | 3600 |
+| AAAA | @ (ou em branco) | 2606:50c0:8002::153 | 3600 |
+| AAAA | @ (ou em branco) | 2606:50c0:8003::153 | 3600 |
+| CNAME | www | fariasjr.github.io. | 3600 |
+
+Observações:
+
+- `@` representa o domínio raiz `fariasjr.com.br`.
+- No campo de destino do CNAME, o ponto final é opcional na maioria dos painéis.
+- Os AAAA (IPv6) são opcionais, mas recomendados.
+- Não crie CNAME no domínio raiz (`@`); para a raiz use registros A/AAAA.
+- Se já existirem registros A ou CNAME antigos para `@`/`www`, remova-os.
+
+## Modo avançado (se preferir colar)
+
+```zone
+$TTL 3600
+@   IN A     185.199.108.153
+@   IN A     185.199.109.153
+@   IN A     185.199.110.153
+@   IN A     185.199.111.153
+@   IN AAAA  2606:50c0:8000::153
+@   IN AAAA  2606:50c0:8001::153
+@   IN AAAA  2606:50c0:8002::153
+@   IN AAAA  2606:50c0:8003::153
+www IN CNAME fariasjr.github.io.
+```
+
+O painel do Registro.br normalmente já mantém as linhas de SOA/NS existentes.
+Não apague os nameservers `a.auto.dns.br` e `b.auto.dns.br`.
+
+## Depois de salvar
+
+Execute na raiz do projeto:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\tools\configurar-dominio.ps1
+```
