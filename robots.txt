@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://fariasjr.github.io/landPageFarias/sitemap.xml

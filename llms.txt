@@ -1,6 +1,7 @@
 # Severino Farias
 
-Severino Farias da Silva Junior é Analista e Desenvolvedor de BI, criador de landing pages e profissional de tecnologia e administração.
+Severino Farias da Silva Junior — Analista e Desenvolvedor de BI, criador de landing pages e profissional de tecnologia e administração.
+Site: https://fariasjr.github.io/landPageFarias/
 
 ## Serviços
 

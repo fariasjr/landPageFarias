@@ -3,7 +3,7 @@
   "short_name": "Severino Farias",
   "description": "Landing pages, Power BI, análise administrativa e suporte técnico.",
   "lang": "pt-BR",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#07111f",
   "theme_color": "#07111f",
