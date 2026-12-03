@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /tools/
+Disallow: /PLANO-DE-LANCAMENTO.md
+Disallow: /health
 
-Sitemap: https://fariasjr.github.io/landPageFarias/sitemap.xml
+Sitemap: https://fariasjr.com.br/sitemap.xml

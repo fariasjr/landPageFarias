@@ -1,7 +1,7 @@
 # Como apontar o domínio fariasjr.com.br para o GitHub Pages
 
-O domínio já está registrado e ativo no Registro.br. Falta configurar a zona DNS
-(hoje ela só tem SOA/NS e um TXT de SPF).
+O domínio está registrado, ativo e com DNS apontando para o GitHub Pages.
+Este documento fica como referência da configuração e das verificações.
 
 Lista pronta para copiar: `tools/zona-dns.txt`.
 
@@ -57,12 +57,12 @@ powershell -ExecutionPolicy Bypass -File .\tools\configurar-dominio.ps1 -Force
 
 ## 3. Confira
 
-- https://fariasjr.com.br
+- https://fariasjr.com.br (URL canônica)
 - https://www.fariasjr.com.br (redireciona para o domínio principal)
 
 ## Observações
 
 - O certificado HTTPS é emitido automaticamente pelo GitHub depois que o DNS aponta. Pode levar até algumas horas.
 - Em **Settings > Pages**, confira se **Enforce HTTPS** está marcado.
-- Enquanto o DNS não estiver configurado, o site continua no ar em
-  https://fariasjr.github.io/landPageFarias/
+- O endereço antigo `https://fariasjr.github.io/landPageFarias/` continua acessível como
+  fallback do GitHub Pages, mas a URL canônica do site é `https://fariasjr.com.br/`.
