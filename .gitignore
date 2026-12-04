@@ -1,0 +1,23 @@
+# Segredos e configuração local
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.log
+
+# Dependências e artefatos
+node_modules/
+dist/
+_site/
+.jekyll-cache/
+.sass-cache/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Materiais locais que não devem ser publicados
+gbp-*.png

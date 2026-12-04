@@ -1,0 +1,14 @@
+# Configuração do build Jekyll usado pelo GitHub Pages.
+# Arquivos listados em "exclude" continuam no repositório, mas não são publicados.
+exclude:
+  - tools
+  - PLANO-DE-LANCAMENTO.md
+  - README.md
+  - .gitignore
+  - .github
+  - node_modules
+  - vendor
+
+# Garante a publicação de arquivos em diretórios com ponto (ex.: security.txt).
+include:
+  - .well-known

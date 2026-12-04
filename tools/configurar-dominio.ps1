@@ -72,7 +72,8 @@ Write-Step 'Criando arquivo CNAME'
 Write-Ok "CNAME -> $Domain"
 
 Write-Step 'Enviando para o GitHub'
-git add -A
+# Lista explícita: evita publicar arquivos não intencionais (segredos, backups, materiais locais).
+git add index.html 404.html sitemap.xml robots.txt llms.txt CNAME
 git commit -m "Configura dominio $Domain" 2>&1 | Out-Host
 if ($LASTEXITCODE -ne 0) { Write-Host 'Nada novo para commit.' }
 git push origin main 2>&1 | Out-Host

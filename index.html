@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="description" content="Landing pages profissionais, dashboards Power BI, dados e ETL, chatbots para WhatsApp e Instagram e suporte de TI. Atendimento direto com Severino Farias.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Severino Farias da Silva Junior">
@@ -47,7 +48,7 @@
         "image": "https://fariasjr.com.br/og-image.png",
         "jobTitle": "Analista e Desenvolvedor de BI",
         "description": "Profissional de tecnologia, dados e gestão com experiência em Power BI, landing pages, análise administrativa, computadores e redes.",
-        "email": "mailto:sairafjr@hotmail.com",
+        "email": "sairafjr@hotmail.com",
         "telephone": "+55 81 98740-4523",
         "sameAs": ["https://linkedin.com/in/sairafjr"],
         "knowsLanguage": ["pt-BR"],
@@ -85,9 +86,9 @@
         "@type": "FAQPage",
         "@id": "https://fariasjr.com.br/#faq",
         "mainEntity": [
-          {"@type": "Question", "name": "Quais serviços Severino Farias oferece?", "acceptedAnswer": {"@type": "Answer", "text": "Criação de landing pages com domínio próprio, dashboards em Power BI, soluções de dados e ETL, chatbots para WhatsApp e Instagram com integração de agenda, análise administrativa, montagem e manutenção de computadores e instalação de redes."}},
-          {"@type": "Question", "name": "Severino Farias atende empresas?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Os serviços são indicados para empresas, empreendedores e profissionais que precisam melhorar sua presença digital, indicadores, processos administrativos ou infraestrutura de TI."}},
-          {"@type": "Question", "name": "Como solicitar um orçamento?", "acceptedAnswer": {"@type": "Answer", "text": "O contato pode ser feito pelo WhatsApp, e-mail ou LinkedIn. A necessidade é avaliada inicialmente para definir a solução e os próximos passos."}}
+          {"@type": "Question", "name": "Quais serviços você oferece?", "acceptedAnswer": {"@type": "Answer", "text": "Criação de landing pages com domínio próprio, dashboards em Power BI, dados e ETL, chatbots para WhatsApp e Instagram com integração de agenda, análise administrativa, montagem e manutenção de computadores e instalação de redes."}},
+          {"@type": "Question", "name": "Você atende empresas e profissionais?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. As soluções atendem empresas, empreendedores e profissionais que precisam melhorar sua presença digital, seus indicadores, processos ou infraestrutura de TI."}},
+          {"@type": "Question", "name": "Como funciona a solicitação de orçamento?", "acceptedAnswer": {"@type": "Answer", "text": "Você explica sua necessidade pelo WhatsApp ou e-mail. Faço uma avaliação inicial para entender o objetivo, definir o escopo e apresentar os próximos passos."}}
         ]
       },
       {
@@ -103,6 +104,7 @@
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <div class="noise" aria-hidden="true"></div>
 
   <header class="header" id="inicio">
@@ -112,11 +114,11 @@
         <span class="logo-text">Severino Farias</span>
       </a>
 
-      <button class="menu-button" type="button" aria-label="Abrir menu" aria-expanded="false">
+      <button class="menu-button" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
 
-      <div class="nav-links">
+      <div class="nav-links" id="nav-links">
         <a href="#servicos">Serviços</a>
         <a href="#sobre">Sobre</a>
         <a href="#experiencia">Experiência</a>
@@ -126,7 +128,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="conteudo">
     <section class="hero">
       <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
       <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
