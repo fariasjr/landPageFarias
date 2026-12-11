@@ -153,28 +153,11 @@ h2 em {
   flex: none;
 }
 
-.logo-text {
-  display: grid;
-  gap: 1px;
-  font-size: 15.5px;
-  line-height: 1.05;
-  letter-spacing: -.02em;
-}
-
-.logo-text strong {
-  color: var(--ink);
-  font-size: 15px;
-  font-weight: 800;
-  letter-spacing: .01em;
-  text-transform: uppercase;
-}
-
-.logo-text small {
-  color: #6b7a90;
-  font-size: 7.5px;
-  font-weight: 600;
-  letter-spacing: .13em;
-  text-transform: uppercase;
+.logo-wordmark {
+  display: block;
+  width: 128px;
+  height: auto;
+  flex: none;
 }
 
 .nav-links {
@@ -1634,12 +1617,8 @@ footer {
   width: 34px;
 }
 
-.footer-content .logo-text strong {
-  color: #fff;
-}
-
-.footer-content .logo-text small {
-  color: #8090a8;
+.footer-content .logo-wordmark {
+  width: 103px;
 }
 
 /* Botão flutuante do WhatsApp */
@@ -2086,8 +2065,8 @@ footer {
     align-items: stretch;
   }
 
-  .logo-text {
-    display: grid;
+  .logo-wordmark {
+    display: block;
   }
 
   .website-preview {
@@ -2190,7 +2169,7 @@ footer {
     font-size: 2.1rem;
   }
 
-  .logo-text {
+  .logo-wordmark {
     display: none;
   }
 
