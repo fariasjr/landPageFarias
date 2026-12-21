@@ -1,68 +1,45 @@
-# Como apontar o domínio fariasjr.com.br para o GitHub Pages
+# Domínio fariasjr.com.br — DNS e hospedagem (VPS + Caddy)
 
-O domínio está registrado, ativo e com DNS apontando para o GitHub Pages.
-Este documento fica como referência da configuração e das verificações.
+O site `https://fariasjr.com.br/` é estático e está publicado em uma **VPS**, servido por **Caddy** com HTTPS. O DNS fica no **Registro.br** e aponta para a VPS.
 
-Lista pronta para copiar: `tools/zona-dns.txt`.
+> **Atenção:** o site **não** é mais hospedado no GitHub Pages. Não use os IPs `185.199.108–111.153`, os IPv6 `2606:50c0:8000::153` etc. nem o `CNAME` para `fariasjr.github.io` em nenhuma configuração nova — isso derrubaria o site na VPS.
 
-## 1. Configure o DNS no Registro.br
+Este documento é só uma referência de operação. Ele fica em `tools/`, que não é publicado (responde 404 em produção).
+
+## 1. DNS no Registro.br
 
 1. Acesse https://registro.br e faça login.
-2. Vá em **Meus domínios** (ou Painel) e selecione **fariasjr.com.br**.
-3. Na seção **DNS**, clique em **Configurar endereçamento**.
-4. Role a página e clique em **Modo Avançado** → **Confirmar**.
-5. Se aparecer a mensagem de que os servidores DNS estão em transição, aguarde
-   algumas horas (domínio recém-registrado). Quando liberar, clique em
-   **Configurar zona DNS**.
-6. Clique em **Nova entrada** e adicione os registros abaixo (um por um):
+2. Vá em **Meus domínios** → **fariasjr.com.br** → **DNS** → **Configurar endereçamento** (ou **Configurar zona DNS**).
+3. Confirme os registros atuais antes de qualquer alteração:
 
 | Tipo  | Nome | Valor |
 |-------|------|-------|
-| A     | @    | 185.199.108.153 |
-| A     | @    | 185.199.109.153 |
-| A     | @    | 185.199.110.153 |
-| A     | @    | 185.199.111.153 |
-| AAAA  | @    | 2606:50c0:8000::153 |
-| AAAA  | @    | 2606:50c0:8001::153 |
-| AAAA  | @    | 2606:50c0:8002::153 |
-| AAAA  | @    | 2606:50c0:8003::153 |
-| CNAME | www  | fariasjr.github.io |
+| A     | @    | `<IP_DA_VPS>` (IPv4 atual da VPS) |
+| A     | www  | `<IP_DA_VPS>` (ou `CNAME www → fariasjr.com.br.`) |
 
-> Se o painel já tiver registros antigos para `@` ou `www`, remova-os antes.
-> O `CNAME` de `www` deve apontar para `fariasjr.github.io` **sem** barra no final.
+- O IPv4 da VPS **não é versionado neste repositório** (para não ficar desatualizado se o servidor mudar). Consulte o valor atual no painel do provedor da VPS ou com o responsável pela infraestrutura.
+- As linhas de `SOA`/`NS` do Registro.br (`a.auto.dns.br`, `b.auto.dns.br`) devem ser mantidas.
+- Se houver registros antigos apontando para o GitHub Pages (IPs `185.199.x.x`, IPv6 `2606:50c0:...` ou `CNAME` para `fariasjr.github.io`), **remova-os**.
 
-7. Salve. A propagação costuma levar de alguns minutos a algumas horas.
+Modelo de anotações: `tools/zona-dns.txt`.
 
-## 2. Finalize no GitHub Pages
+## 2. Onde fica a configuração do servidor
 
-Depois que o DNS estiver apontando, rode na pasta do projeto:
+- O **Caddyfile**, o firewall, o certificado TLS e o deploy ficam **na VPS**, fora deste repositório.
+- Cabe ao Caddy (não ao repositório) enviar os cabeçalhos de segurança — incluindo a CSP por header, compatível com as fontes self-hosted (`style-src 'self'; font-src 'self'`) — e responder 404 para caminhos internos como `/tools/`, `/PLANO-DE-LANCAMENTO.md`, `/gbp-*.png` e `/.gitignore`.
+- O `<meta http-equiv="Content-Security-Policy">` em `index.html` e `404.html` é apenas uma camada extra; mantenha-o alinhado com a política enviada pelo Caddy.
 
-```powershell
-powershell -ExecutionPolicy Bypass -File .\tools\configurar-dominio.ps1
-```
+## 3. Publicar mudanças no site
 
-O script:
+1. Altere os arquivos estáticos neste repositório.
+2. Faça commit na `main`.
+3. O envio para a VPS (deploy) é feito pelo responsável da infraestrutura, fora deste repositório.
 
-- confere se o DNS já aponta para o GitHub Pages;
-- cria o arquivo `CNAME` com `fariasjr.com.br`;
-- atualiza canonical, `og:url`, sitemap, robots e llms.txt;
-- envia para o GitHub e configura o domínio no Pages;
-- ativa HTTPS quando o certificado estiver pronto.
+> O antigo `tools/configurar-dominio.ps1` foi removido: ele automatizava `git push`, criava `CNAME` e chamava a API do GitHub Pages, o que não se aplica mais a esta hospedagem.
 
-Se quiser forçar mesmo sem o DNS pronto (o site pode ficar fora do ar até propagar):
+## 4. Conferir depois de qualquer mudança de DNS
 
-```powershell
-powershell -ExecutionPolicy Bypass -File .\tools\configurar-dominio.ps1 -Force
-```
-
-## 3. Confira
-
-- https://fariasjr.com.br (URL canônica)
-- https://www.fariasjr.com.br (redireciona para o domínio principal)
-
-## Observações
-
-- O certificado HTTPS é emitido automaticamente pelo GitHub depois que o DNS aponta. Pode levar até algumas horas.
-- Em **Settings > Pages**, confira se **Enforce HTTPS** está marcado.
-- O endereço antigo `https://fariasjr.github.io/landPageFarias/` continua acessível como
-  fallback do GitHub Pages, mas a URL canônica do site é `https://fariasjr.com.br/`.
+- https://fariasjr.com.br/ responde 200 com o site atual.
+- https://www.fariasjr.com.br/ redireciona para `https://fariasjr.com.br/`.
+- Caminhos internos (`/tools/`, `/PLANO-DE-LANCAMENTO.md`, `/gbp-logo.png`, `/.gitignore`) continuam respondendo 404.
+- O certificado HTTPS está válido (renovação automática pelo Caddy).
