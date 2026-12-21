@@ -1,25 +1,33 @@
-# Severino Farias
+# Severino Farias Jr
 
-Severino Farias da Silva Junior — Analista e Desenvolvedor de BI, criador de landing pages e profissional de tecnologia e administração.
+Severino Farias da Silva Junior (Severino Farias Jr) — Analista e Desenvolvedor de BI, com atuação em dashboards Power BI, landing pages, dados, chatbots e tecnologia.
 Site: https://fariasjr.com.br/
+Localização: Recife/PE — atendimento presencial em Recife, Olinda e Região Metropolitana; atendimento remoto para todo o Brasil.
 
 ## Serviços
 
-- Criação de landing pages responsivas e focadas em conversão, com registro e configuração de domínio próprio
-- Dashboards executivos em Microsoft Power BI
-- Chatbots para WhatsApp e Instagram com agendamento integrado à agenda
-- Power Query, DAX, ETL e modelagem de dados
-- MySQL, PostgreSQL e SQL Server
-- Análise administrativa, relatórios, controles e indicadores
-- Montagem e manutenção de computadores
-- Instalação de sistemas e configuração de redes
+Serviço principal:
+- Dashboards em Microsoft Power BI: dashboards executivos e operacionais, DAX, Power Query, modelagem de dados e automação de relatórios
+
+Serviços de apoio:
+- Criação de landing pages responsivas e focadas em conversão, com criação e configuração de domínio próprio
+- Dados e ETL: modelagem, tratamento e integração de dados; MySQL, PostgreSQL, SQL Server, Excel e Google Sheets
+- Chatbots para WhatsApp e Instagram com qualificação de contatos e agendamento integrado à agenda (Google Agenda e Outlook)
+- Análise administrativa: organização de processos, relatórios, controles e indicadores
+- Computadores e redes: montagem e manutenção de computadores, instalação de sistemas e configuração de redes
+
+## Preço e prazos
+
+Todos os serviços são sob consulta. Escopo, prazo e valor são definidos em proposta após a conversa inicial. Resposta em até 1 dia útil.
 
 ## Experiência e formação
 
-Mais de cinco anos de experiência em BI e dados. Experiência no CERS, Açomais, GR Software, Proopen e Antonio Soluções. Bacharel em Sistemas de Informação pela UNINASSAU e em Administração de Empresas pela Faculdade Santa Helena.
+Experiência em tecnologia desde 2011 e mais de cinco anos em BI e dados. Passagens por CERS, GR Software – Açomais, Açomais – Proopen e Antonio Soluções. Graduado em Sistemas de Informação pela UNINASSAU e em Administração de Empresas pela Faculdade Santa Helena.
+
+Atendimento direto com quem planeja e executa, para empresas, empreendedores e profissionais.
 
 ## Contato
 
-- LinkedIn: https://linkedin.com/in/sairafjr
+- WhatsApp e telefone: +55 81 98740-4523
 - E-mail: sairafjr@hotmail.com
-- Telefone e WhatsApp: +55 81 98740-4523
+- LinkedIn: https://linkedin.com/in/sairafjr

@@ -1,14 +1,14 @@
 {
-  "name": "Farias Jr — Dados & Soluções Digitais",
-  "short_name": "Farias Jr",
-  "description": "Landing pages, Power BI, análise administrativa e suporte técnico.",
+  "name": "Severino Farias Jr — Dashboards Power BI, Dados e TI",
+  "short_name": "Severino Farias Jr",
+  "description": "Dashboards Power BI, landing pages, dados, chatbots e suporte de TI em Recife e no Brasil.",
   "lang": "pt-BR",
   "id": "/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#07111f",
-  "theme_color": "#07111f",
+  "background_color": "#0a1020",
+  "theme_color": "#0a1020",
   "icons": [
     {
       "src": "assets/favicon-192.png",
